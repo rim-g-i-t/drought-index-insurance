@@ -1,0 +1,2 @@
+# Drought-and-the-Moroccan-Stock-Market-Sector-Rainfall-Sensitivity-and-Index-Insurance.
+Using an Oracle SQL database, this project analyzes how rainfall in Moroccan farming regions relates to the stock performance of Cosumar, Lesieur and Maroc Telecom. It examines sector sensitivity and delayed drought effects, then simulates index-based insurance to estimate payouts and premiums linked to climate risk.
